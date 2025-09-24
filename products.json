@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p001",
+    "title": "Jeans dama - Azul oscuro",
+    "price": 70000,
+    "category": "Jeans",
+    "description": "Jeans para dama, tallas 6 a 20. Ajuste cómodo y resistente.",
+    "image": "images/jeans-dama-azul.jpg",
+    "stock": 12
+  },
+  {
+    "id": "p002",
+    "title": "Perfume dama - Flor de Noche",
+    "price": 60000,
+    "category": "Perfumes",
+    "description": "Aroma floral duradero. 100ml.",
+    "image": "images/perfume-dama-flor.jpg",
+    "stock": 20
+  },
+  {
+    "id": "p003",
+    "title": "Sandalias tipo Crocs unisex",
+    "price": 75000,
+    "category": "Sandalias",
+    "description": "Sandalias cómodas, varias tallas y colores.",
+    "image": "images/crocs-unisex.jpg",
+    "stock": 30
+  }
+]
